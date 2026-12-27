@@ -7,7 +7,7 @@
 - Web — [Books to Scrape](https://books.toscrape.com/): Selenium WebDriver, 6 сценариев (8 запусков).
 - Android — Wikipedia: Appium, 4 сценария (6 запусков).
 
-Тесты используют TestNG, Page Object Model, DataProvider и явные ожидания. Два итоговых прогона завершились успешно — 14/14 тестов каждый. Подробнее — [отчёт о тестировании](docs/TEST_REPORT.md).
+Тесты используют TestNG, Page Object Model, DataProvider и явные ожидания. 
 
 ## 2. Требуемое окружение
 
