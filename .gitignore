@@ -1,0 +1,12 @@
+target/
+test-output/
+.idea/
+*.iml
+.vscode/
+*.apk
+apk/
+appium.log
+.env
+node_modules/
+docs/
+
