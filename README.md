@@ -32,7 +32,7 @@ mvn clean test -Pweb
 
 ## 4. Запуск мобильных тестов
 
-**4.1 Подготовьте Android.** 
+### 4.1 Подготовьте Android
 
 - В Android Studio создайте и запустите эмулятор Android 14 (API 34); 
 
@@ -52,7 +52,7 @@ adb devices -l
 
 Устройство должно отображаться со статусом `device`.
 
-**4.2 Установите Wikipedia.** 
+### 4.2 Установите Wikipedia 
 
 Скачайте [официальный APK версии 50626](https://releases.wikimedia.org/mobile/android/wikipedia/stable/wikipedia-50626-r-2026-12-16.apk), сохраните его как `apk/wikipedia.apk` и выполните:
 
@@ -62,7 +62,7 @@ adb -s emulator-5554 install -r apk/wikipedia.apk
 
 Откройте приложение, пройдите приветственные экраны и установите English (en) основным языком Wikipedia.
 
-**4.3 Установите и запустите Appium.** 
+### 4.3 Установите и запустите Appium
 
 В терминале с настроенными JAVA_HOME и ANDROID_HOME выполните:
 
@@ -75,7 +75,9 @@ appium.cmd --address 127.0.0.1 --port 4723
 
 В Linux/macOS используйте `npm` и `appium` вместо CMD-обёрток. Проверьте готовность сервера по адресу http://127.0.0.1:4723/status. Оставьте Appium и эмулятор запущенными.
 
-**4.4 Запустите тесты** в отдельном терминале:
+### 4.4 Запустите тесты
+
+В отдельном терминале выполните:
 
 ```powershell
 mvn clean test -Pmobile "-Dmobile.udid=emulator-5554"
